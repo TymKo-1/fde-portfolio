@@ -1,0 +1,20 @@
+{
+  "source_sha256": "a700e3533155319bf63cc485d4f601993acf45887222b7d191d737e75c9f6880",
+  "rows": 7,
+  "columns": 3,
+  "malformed_rows": 0,
+  "exact_duplicate_rows": 1,
+  "missing_by_column": {
+    "age": 1,
+    "salary_usd": 1,
+    "role": 0
+  },
+  "salary_missing": 1,
+  "salary_invalid_format_or_nonpositive": 2,
+  "age_invalid_or_missing": 2,
+  "notes": [
+    "Exact duplicates are records, not necessarily repeat respondents.",
+    "Missing values need domain interpretation; no rows were changed or deleted.",
+    "Salary validation accepts simple decimal dot/comma formats; ambiguous grouping is flagged."
+  ]
+}
