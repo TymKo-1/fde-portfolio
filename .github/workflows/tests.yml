@@ -1,0 +1,20 @@
+name: Portfolio checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Verify generated examples
+        run: |
+          python3 triage.py --input examples/synthetic_accounts.csv --annotations examples/simulated_model_annotations.json --output /tmp/triage.csv
+          diff -u examples/expected_output.csv /tmp/triage.csv
+          python3 salary_quality.py --input examples/synthetic_salary.csv --output /tmp/salary.json
+          diff -u examples/salary_quality_expected.json /tmp/salary.json
