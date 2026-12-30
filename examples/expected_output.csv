@@ -1,0 +1,8 @@
+account_id,priority,score,confidence,reason,review_required
+SYN-001,HIGH,8.2,high,All priority thresholds met; human approval required before outreach.,True
+SYN-002,MEDIUM,5.4,medium,Some opportunity signals; check fit and scope.,True
+SYN-003,REJECT,2.4,high,Insufficient business fit.,True
+SYN-004,REVIEW,,low,No supporting evidence.,True
+SYN-005,REVIEW,8.4,low,Low model confidence; verify source evidence.,True
+SYN-006,REVIEW,7.0,low,Missing or invalid model annotation; verify manually.,True
+SYN-007,REVIEW,,low,Invalid input; inspect source record.,True
