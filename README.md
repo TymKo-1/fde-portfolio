@@ -11,7 +11,7 @@ A **runnable, AI-assisted portfolio reconstruction** of patterns used in my priv
 
 | Problem | Approach | Evidence |
 |---|---|---|
-| A team needs to prioritize accounts from imperfect evidence without blindly trusting an AI score. | Validate input; accept only a structured annotation; calculate an auditable rule-based score; route uncertain or invalid items to a human. | [Runnable Python demo](triage.py), [synthetic fixtures](examples/), [10 unit tests](tests/test_triage.py), [example output](examples/expected_output.csv). |
+| A team needs to prioritize accounts from imperfect evidence without blindly trusting an AI score. | Validate input; accept only a structured annotation; calculate an auditable rule-based score; route uncertain or invalid items to a human. | [Runnable Python demo](triage.py), [synthetic fixtures](examples/), [10 workflow unit tests](tests/test_triage.py), [example output](examples/expected_output.csv). |
 
 ```mermaid
 flowchart LR
@@ -35,6 +35,17 @@ python3 -m unittest discover -s tests -v
 ```
 
 The expected fixture outcome: one high-priority candidate, one medium, one rejected, and four routed to review because evidence, confidence, model output or source data did not meet the decision standard. All rows require human approval; the demo never initiates outreach.
+
+## Second demo: aggregate-only data quality
+
+The [salary quality validator](salary_quality.py) reconstructs the input-validation stage of Ukraine Salary Analytics using a [seven-row synthetic CSV](examples/synthetic_salary.csv). It checks shape, missing fields, exact duplicates, salary formats, age ranges and raw SHA-256. It only emits aggregate counts, never individual salary rows.
+
+```bash
+python3 salary_quality.py --input examples/synthetic_salary.csv \
+  --output output/salary_quality.json
+```
+
+[Expected aggregate report](examples/salary_quality_expected.json) · [4 additional tests](tests/test_salary_quality.py). Total: 14 automated tests across both demos.
 
 ## Selected case studies
 
