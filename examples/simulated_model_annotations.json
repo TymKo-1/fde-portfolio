@@ -1,0 +1,8 @@
+{
+  "SYN-001": {"confidence": "high", "rationale": "Synthetic evidence supports all three opportunity dimensions."},
+  "SYN-002": {"confidence": "medium", "rationale": "Synthetic evidence suggests moderate fit."},
+  "SYN-003": {"confidence": "high", "rationale": "Synthetic account lacks a physical offering."},
+  "SYN-004": {"confidence": "high", "rationale": "A simulated hallucination without source evidence."},
+  "SYN-005": {"confidence": "low", "rationale": "Synthetic evidence is ambiguous."},
+  "SYN-007": {"confidence": "high", "rationale": "Invalid source data must not pass validation."}
+}
