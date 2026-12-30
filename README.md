@@ -51,7 +51,7 @@ python3 salary_quality.py --input examples/synthetic_salary.csv \
 
 1. [AI-assisted lead-scoring MVP](docs/lead-scoring.md) — private Python project using web capture, LLM text/vision analysis and deterministic scoring; 174 company-level review packages observed in project artifacts.
 2. [Ukraine Salary Analytics](docs/salary-analytics.md) — source onboarding and data quality work on 14,361 survey responses × 40 fields, with integrity checks and reproducible documentation.
-3. [Twyne mobile prototype](docs/mobile-prototype.md) — AI-assisted Expo / React Native / TypeScript exploration, authentication and release troubleshooting. Prototype, not an assertion of commercial release.
+3. [Twyne Moments — commercial iOS product](docs/mobile-prototype.md) — [published paid App Store app](https://apps.apple.com/us/app/twyne-moments/id6754911019); AI-assisted React Native / Expo development, release troubleshooting, go-to-market and monetization strategy.
 
 ## Delivery approach
 
