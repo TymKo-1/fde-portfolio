@@ -1,0 +1,8 @@
+account_id,industry,evidence,visual_gap,business_fit,complexity
+SYN-001,manufacturing,Demo catalog with incomplete product visuals,8,9,7
+SYN-002,retail,Demo product pages with moderate inconsistencies,5,6,5
+SYN-003,software,Demo software service with no physical product,3,2,2
+SYN-004,manufacturing,,9,9,9
+SYN-005,manufacturing,Demo product visuals require review,9,8,8
+SYN-006,manufacturing,Demo missing model annotation,7,7,7
+SYN-007,manufacturing,Demo invalid numeric field,11,8,8
