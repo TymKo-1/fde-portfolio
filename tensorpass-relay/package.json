@@ -1,0 +1,22 @@
+{
+  "name": "relay-onboarding-aiconnect",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "test:browser": "node scripts/browser-smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@tensorpass/aiconnect": "0.1.30",
+    "@tensorpass/aiconnect-elements": "0.1.30"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}
